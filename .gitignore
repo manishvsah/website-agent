@@ -1,5 +1,11 @@
+# Python environment and cache
 .venv/
 __pycache__/
+*.py[cod]
+
+# Local environment variables
+.env
+
+# Generated application data
 sessions/
 sites/
-*.pyc
